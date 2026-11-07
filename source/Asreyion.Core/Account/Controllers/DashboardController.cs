@@ -1,10 +1,10 @@
-using Asreyion.Core.ControlPanels.Account.Models;
+using Asreyion.Core.Account.Models;
 using Asreyion.Core.Authentication.Data;
 using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Identity;
 using Microsoft.AspNetCore.Mvc;
 
-namespace Asreyion.Core.ControlPanels.Account.Controllers;
+namespace Asreyion.Core.Account.Controllers;
 
 /// <summary>
 /// Manages account settings and connected external sign-in providers.

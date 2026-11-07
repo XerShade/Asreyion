@@ -11,7 +11,12 @@
         <i class="admin-nav-item-icon fa-solid fa-house fa-fw me-2" aria-hidden="true"></i>
         Dashboard
     </a>
-    <a href="/administration/hooks" class="admin-nav-item @(currentController == "Dashboard" && currentAction == "Hooks" ? "active" : "")">
+</div>
+
+<div class="admin-nav-section">
+    <div class="admin-nav-section-title">System</div>
+
+    <a href="/administration/system/hooks" class="admin-nav-item @(currentController == "HooksAdministration" && currentAction == "Hooks" ? "active" : "")">
         <i class="admin-nav-item-icon fa-solid fa-plug fa-fw me-2" aria-hidden="true"></i>
         Hooks
     </a>

@@ -33,8 +33,6 @@
     <Content Include="$(MSBuildThisFileDirectory)Administration\Views\BlogManagement\PostForm.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Administration\Views\BlogManagement\CategoryForm.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Administration\Views\BlogManagement\TagForm.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\_ViewImports.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\_ViewStart.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Views\Blog\Blog\Index.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Views\Blog\Posts\Index.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Views\Blog\Categories\Index.cshtml" />

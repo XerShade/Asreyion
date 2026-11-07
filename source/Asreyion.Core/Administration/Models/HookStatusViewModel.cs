@@ -1,6 +1,4 @@
-using Asreyion.Core.Hooks.Interfaces;
-
-namespace Asreyion.Core.ControlPanels.Administration.Models;
+namespace Asreyion.Core.Administration.Models;
 
 /// <summary>
 /// Describes a discovered hook and the contracts it is registered to provide.

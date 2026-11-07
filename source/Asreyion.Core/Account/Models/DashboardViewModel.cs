@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Identity;
 
-namespace Asreyion.Core.ControlPanels.Account.Models;
+namespace Asreyion.Core.Account.Models;
 
 /// <summary>
 /// Account details and connected sign-in providers shown on the account dashboard.

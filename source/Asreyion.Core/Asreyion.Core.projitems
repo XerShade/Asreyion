@@ -9,15 +9,14 @@
     <Import_RootNamespace>Asreyion.Core</Import_RootNamespace>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Hooks\AccountViewLocationExpandHook.cs" />
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Hooks\AdministrationViewLocationExpandHook.cs" />
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Hooks\ModerationViewLocationExpandHook.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Administration\Hooks\AdministrationViewLocationExpandHook.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Database\Migrations\**\*.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Files\Models\StoredFile.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Files\Services\Interfaces\IFileUploadService.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Files\Services\FileUploadService.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Files\Controllers\FileUploadController.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Files\Hooks\FileServiceHooks.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Administration\Controllers\HooksAdministrationController.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Hooks\Attributes\HookDependenciesAttribute.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Hooks\Attributes\HookDescriptionAttribute.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Hooks\Attributes\HookNameAttribute.cs" />
@@ -28,14 +27,13 @@
     <Compile Include="$(MSBuildThisFileDirectory)Hooks\Hooks\IConfigureServicesHook.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Authentication\Models\ExternalLoginConfirmationViewModel.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Authentication\Models\ExternalLoginLinkingViewModel.cs" />
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Account\Models\DashboardViewModel.cs" />
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Hooks\ControlPanelViewLocationExpandHook.cs" />
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Moderation\Controllers\DashboardController.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Account\Models\DashboardViewModel.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Moderation\Controllers\DashboardController.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Configuration\HostConfiguration.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Authentication\Data\ApplicationUser.cs" />
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Account\Controllers\DashboardController.cs" />
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Controllers\DashboardController.cs" />
-    <Compile Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Models\HookStatusViewModel.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Account\Controllers\DashboardController.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Administration\Controllers\DashboardController.cs" />
+    <Compile Include="$(MSBuildThisFileDirectory)Administration\Models\HookStatusViewModel.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Database\DbContexts\AuthenticationDbContext.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Database\DbContexts\DataDbContext.cs" />
     <Compile Include="$(MSBuildThisFileDirectory)Authentication\Models\LoginViewModel.cs" />
@@ -74,40 +72,41 @@
     <Compile Include="$(MSBuildThisFileDirectory)Services\Interfaces\ITypeDiscoveryService.cs" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Account\Views\Dashboard\Index.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Views\Dashboard\Index.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Views\Dashboard\Hooks.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Views\Shared\_AdminLayout.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Views\Shared\_HeaderActions.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Views\Shared\_Sidebar.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Moderation\Views\Dashboard\Index.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Moderation\Views\Shared\_Sidebar.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Account\Views\Dashboard\_Sidebar.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Account\Views\Dashboard\Index.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\Dashboard\Index.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\HooksAdministration\Hooks.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\Shared\_AdminLayout.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\Shared\_HeaderActions.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\Shared\_Sidebar.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Moderation\Views\Dashboard\Index.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Moderation\Views\Shared\_Sidebar.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Account\Views\Shared\_Sidebar.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Authentication\Views\Session\ExternalLoginConfirmation.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Authentication\Views\Session\ExternalLoginLinking.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Authentication\Views\Session\Login.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Authentication\Views\_ViewImports.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Authentication\Views\_ViewStart.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Account\Views\_ViewImports.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Account\Views\_ViewStart.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Account\Views\_ViewImports.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Account\Views\_ViewStart.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\_ViewImports.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Administration\Views\_ViewStart.cshtml" />
     <Content Include="$(MSBuildThisFileDirectory)Navigation\Views\_ViewImports.cshtml">
       <ExcludeFromSingleFile>true</ExcludeFromSingleFile>
       <CopyToPublishDirectory>PreserveNewest</CopyToPublishDirectory>
     </Content>
   </ItemGroup>
   <ItemGroup>
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Views\_ViewStart.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Moderation\Views\_ViewStart.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Moderation\Views\_ViewStart.cshtml" />
   </ItemGroup>
   <ItemGroup>
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Administration\Views\_ViewImports.cshtml" />
-    <Content Include="$(MSBuildThisFileDirectory)ControlPanels\Moderation\Views\_ViewImports.cshtml" />
+    <Content Include="$(MSBuildThisFileDirectory)Moderation\Views\_ViewImports.cshtml" />
   </ItemGroup>
   <ItemGroup>
+    <Folder Include="$(MSBuildThisFileDirectory)Account\Views\Shared\" />
+    <Folder Include="$(MSBuildThisFileDirectory)Administration\Hooks\" />
     <Folder Include="$(MSBuildThisFileDirectory)Authentication\" />
     <Folder Include="$(MSBuildThisFileDirectory)Authentication\" />
     <Folder Include="$(MSBuildThisFileDirectory)Authentication\" />
-    <Folder Include="$(MSBuildThisFileDirectory)ControlPanels\" />
     <Folder Include="$(MSBuildThisFileDirectory)Database\" />
   </ItemGroup>
   <ItemGroup>

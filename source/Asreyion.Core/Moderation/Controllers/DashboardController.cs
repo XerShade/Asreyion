@@ -1,6 +1,6 @@
 using Microsoft.AspNetCore.Mvc;
 
-namespace Asreyion.Core.ControlPanels.Moderation.Controllers;
+namespace Asreyion.Core.Moderation.Controllers;
 
 /// <summary>
 /// Displays the moderation dashboard.
